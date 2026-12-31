@@ -6,6 +6,11 @@
 
 <p align="center">VPN-клиент на базе Xray. Ваши профили, ваши подписки, управление подключением в одном приложении.</p>
 
+> [!CAUTION]
+> **ALPA находится в активной разработке.** Возможны ошибки и нестабильная работа отдельных функций. Обнаруженные проблемы будут устраняться в последующих обновлениях.
+>
+> **ALPA is under active development.** Some features may be unstable or contain bugs. Reported issues will be addressed in future updates.
+
 <p align="center">
   <a href="https://github.com/bunkerovod/ALPA-Android/releases/download/v0.7.6/ALPA-Android.apk"><img alt="Скачать ALPA 0.7.6" src="https://img.shields.io/badge/Скачать-ALPA%200.7.6-0F766E?style=for-the-badge"></a>
   <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&amp;logo=android&amp;logoColor=white">
